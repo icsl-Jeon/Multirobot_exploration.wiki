@@ -16,6 +16,15 @@ http://wiki.ros.org/turtlebot_navigation/Tutorials
 roslaunch turtlebot_gazebo turtlebot_world.launch
 roslaunch turtlebot_teleop keyboard_teleop.launch
 ```
+
+### gmapping and teleoperation demo 
+```
+roslaunch turtlebot_gazebo turtlebot_world.launch 
+roslaunch turtlebot_gazebo gmapping_demo.launch 
+roslaunch turtlebot_teleop keyboard_teleop.launch
+roslaunch turtlebot_rviz_launchers view_navigation.launch 
+```
+
 # Multi robot SLAM 
 http://wiki.ros.org/multirobot_map_merge
 
