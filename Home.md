@@ -1,6 +1,9 @@
-# Initial bringing up 
-**two packages are required** 
+# gmapping preliminary 
 
+* spawner: publish:  { tf info, Laserscan data from depth camera}
+* mapper : subscribe: {info from spawner} publish: {map}
+
+**two packages are required** 
 ## simulator
 turtlebot_gazebo : https://github.com/turtlebot/turtlebot_simulator/
 
