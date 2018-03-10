@@ -8,7 +8,7 @@ the gmapping doesn't fit our concern:
 
 ### 2. depth images-> PointCloud of multiple robots -> merge them into one PointCloud -> convert PCL to PCL2  
 
-*depth images-> Pointcloud
+* depth images-> Pointcloud
 http://wiki.ros.org/depth_image_proc
-*PointCloud -> PointCloud2
+* PointCloud -> PointCloud2
 http://wiki.ros.org/point_cloud_converter
