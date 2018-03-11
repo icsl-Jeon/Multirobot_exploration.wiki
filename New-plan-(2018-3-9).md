@@ -12,3 +12,7 @@ the gmapping doesn't fit our concern:
 http://wiki.ros.org/depth_image_proc
 * PointCloud -> PointCloud2
 http://wiki.ros.org/point_cloud_converter
+
+## merging 2 PointCloud2 
+refer 
+https://answers.ros.org/question/150206/merging-2-pcl-from-kinects/
